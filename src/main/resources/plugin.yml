@@ -1,0 +1,27 @@
+name: CoordsTracker
+version: 1.0.0
+main: dev.tracker.coordstracker.CoordsTrackerPlugin
+api-version: "1.21"
+description: Tracks player coordinates and broadcasts them to a world every 2 minutes
+author: CoordsTracker
+
+commands:
+  settrackedplayer:
+    description: Set the player to track in a specific world
+    usage: /settrackedplayer <world> <playerName>
+    permission: coordstracker.settrackedplayer
+
+  removetrackedplayer:
+    description: Remove tracking for a specific world
+    usage: /removetrackedplayer <world>
+    permission: coordstracker.settrackedplayer
+
+  listtrackedplayers:
+    description: List all currently tracked players
+    usage: /listtrackedplayers
+    permission: coordstracker.settrackedplayer
+
+permissions:
+  coordstracker.settrackedplayer:
+    description: Allows using the settrackedplayer command
+    default: op
